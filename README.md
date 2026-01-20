@@ -62,28 +62,6 @@ src/
 ├── App.css
 ├── index.js
 
-
----
-
-## 🔁 State Management
-
-- Redux is used to manage cart state
-- Actions include:
-  - Add to cart
-  - Remove from cart
-  - Calculate total amount
-- Cart state persists across pages
-
----
-
-## 🧭 Routing
-
-- `/` → Home page
-- `/product/:id` → Product detail page
-- `/cart` → Cart page
-- `/checkout` → Checkout page
-- `*` → 404 Not Found page
-
 ---
 
 ## ⚙️ How to Run the Project
